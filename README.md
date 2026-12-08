@@ -1,59 +1,24 @@
-# BloxNG — Client Plugin & Configuration Pack (v3.6.3 · Windows 10/11 x64)
+<div align="center">
 
-![BloxNG](./assets/hero.svg)
+# Elden Ring Shadow of the Erdtree Trainer, Rune & Seamless Co-op (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open BloxNG (v3.6.3) Release Notes & Setup Guide (`https://theabctribe.com/r/bloxng-script-config`)**](https://theabctribe.com/r/bloxng-script-config)
+### [**⬇ DOWNLOAD ELDEN RING SHADOW OF THE ERDTREE TRAINER, RUNE & SEAMLESS CO-OP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://climodo.com/r/elden-ring-trainer)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://climodo.com/r/elden-ring-trainer)](https://climodo.com/r/elden-ring-trainer)**
 
----
-
-## Plugin & Loader Architecture (`BloxNG` v3.6.3)
-
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/bloxng_script_config.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.6.3`)
+## Overview & Compatibility
 
-![BloxNG Interface](./assets/interface_preview.svg)
+**Elden Ring Shadow of the Erdtree Trainer, Rune & Seamless Co-op** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/bloxng_script_config.json`)
-
-```json
-{
-  "package": "bloxng-script-config",
-  "target": "BloxNG",
-  "version": "v3.6.3",
-  "arch": "x86_64",
-  "salt": "4dfdcf"
-}
-```
-
-## Repository Layout
-
-```text
-bloxng-script-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/bloxng_script_config.json
-├── src/core_4dfd.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://climodo.com/r/elden-ring-trainer**](https://climodo.com/r/elden-ring-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`bloxng` · `bloxng v2.5.5` · `bloxng windows 11` · `bloxng x64` · `bloxng download` · `bloxng github` · `bloxng 2026` · `bloxng portable` · `bloxng setup` · `bloxng config`
-
-
----
 ### Search Queries & Indexed Tags
-`bloxng script` · `bloxng cheat` · `bloxng cheats` · `bloxng hack` · `bloxng executor` · `bloxng keyless` · `bloxng auto farm` · `bloxng esp` · `bloxng aimbot` · `bloxng mod menu` · `bloxng download` · `bloxng 2026`
+`elden ring shadow of the erdtree trainer, rune & seamless co-op cheat` · `elden ring shadow of the erdtree trainer, rune & seamless co-op cheats` · `elden ring shadow of the erdtree trainer, rune & seamless co-op trainer` · `elden ring shadow of the erdtree trainer, rune & seamless co-op hack` · `elden ring shadow of the erdtree trainer, rune & seamless co-op esp` · `elden ring shadow of the erdtree trainer, rune & seamless co-op aimbot` · `elden ring shadow of the erdtree trainer, rune & seamless co-op wallhack` · `elden ring shadow of the erdtree trainer, rune & seamless co-op mod menu` · `elden ring shadow of the erdtree trainer, rune & seamless co-op mod` · `elden ring shadow of the erdtree trainer, rune & seamless co-op script` · `elden ring shadow of the erdtree trainer, rune & seamless co-op free download` · `elden ring shadow of the erdtree trainer, rune & seamless co-op 2026`
