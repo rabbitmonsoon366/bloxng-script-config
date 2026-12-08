@@ -2,7 +2,7 @@
 
 ![BloxNG](./assets/hero.svg)
 
-### [**⬇ Open BloxNG (v3.6.3) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open BloxNG (v3.6.3) Release Notes & Setup Guide (`https://theabctribe.com/r/bloxng-script-config`)**](https://theabctribe.com/r/bloxng-script-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ bloxng-script-config/
 ## Search Tags & Related Queries
 
 `bloxng` · `bloxng v2.5.5` · `bloxng windows 11` · `bloxng x64` · `bloxng download` · `bloxng github` · `bloxng 2026` · `bloxng portable` · `bloxng setup` · `bloxng config`
+
+
+---
+### Search Queries & Indexed Tags
+`bloxng script` · `bloxng cheat` · `bloxng cheats` · `bloxng hack` · `bloxng executor` · `bloxng keyless` · `bloxng auto farm` · `bloxng esp` · `bloxng aimbot` · `bloxng mod menu` · `bloxng download` · `bloxng 2026`
